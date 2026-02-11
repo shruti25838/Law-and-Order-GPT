@@ -1,0 +1,13 @@
+{
+  "name": "law-and-order-gpt",
+  "version": "1.0.0",
+  "description": "Law & Order: GPT - Legal Document Analysis Platform",
+  "scripts": {
+    "install-frontend": "cd frontend && npm install",
+    "build-frontend": "cd frontend && npm run build",
+    "start-frontend": "cd frontend && npm run preview"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
