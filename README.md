@@ -67,7 +67,6 @@ npm run dev
 
 - **Frontend**: [https://legallens-ai-frontend.onrender.com](https://legallens-ai-frontend.onrender.com)
 - **Backend**: [https://legallens-ai-backend.onrender.com](https://legallens-ai-backend.onrender.com)
-- **GitHub**: [https://github.com/shruti25838/Law-and-Order-GPT](https://github.com/shruti25838/Law-and-Order-GPT)
 
 ## Usage
 
