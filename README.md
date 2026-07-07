@@ -1,4 +1,4 @@
-# Law & Order: GPT
+# LegalLens AI
 
 An intelligent AI-powered web application for analyzing legal documents and generating smart arguments.
 
